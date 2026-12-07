@@ -1,0 +1,38 @@
+/* Reset + base typography */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{font-family:var(--f-body);font-size:var(--fs-body);line-height:1.5;color:var(--md);background:var(--bg);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+[hidden]{display:none!important}
+img,svg{display:block;max-width:100%}
+img{height:auto}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0}
+ul,ol{list-style:none}
+h1,h2,h3,h4{font-weight:inherit;line-height:1.1}
+table{border-collapse:collapse;width:100%}
+:focus-visible{outline:2px solid var(--m);outline-offset:3px;border-radius:6px}
+::selection{background:var(--rose-3);color:var(--md)}
+
+.visually-hidden{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip-link{position:absolute;left:12px;top:-60px;z-index:100;background:var(--m);color:#fff;padding:10px 16px;border-radius:var(--r-sm)}
+.skip-link:focus{top:12px}
+
+.container{max-width:var(--container);margin:0 auto;padding:0 var(--pad)}
+.display{font-family:var(--f-display);font-weight:400;letter-spacing:-.04em}
+.h1{font-family:var(--f-display);font-weight:400;font-size:var(--fs-h1);line-height:1.02;letter-spacing:-.04em}
+.h2{font-family:var(--f-display);font-weight:400;font-size:var(--fs-h2);letter-spacing:-.04em;line-height:1.05}
+.h3{font-family:var(--f-display);font-weight:400;font-size:var(--fs-h3);letter-spacing:-.03em}
+.muted{color:var(--muted)}
+.hl{background:linear-gradient(transparent 68%,var(--rose-3) 68%)}
+.prose{font-size:16px;line-height:1.75;color:#5d4247;max-width:720px}
+.prose>*+*{margin-top:1em}
+.prose h2{font-family:var(--f-display);font-weight:400;font-size:26px;letter-spacing:-.03em;color:var(--md);margin-top:1.6em}
+.prose h3{font-weight:600;font-size:18px;color:var(--md);margin-top:1.4em}
+.prose ul{list-style:disc;padding-left:1.2em}
+.prose ol{list-style:decimal;padding-left:1.2em}
+.prose a{color:var(--m);text-decoration:underline;text-underline-offset:3px}
+.prose blockquote{border-left:3px solid var(--rose-3);padding:4px 0 4px 20px;font-family:var(--f-display);font-size:20px;letter-spacing:-.02em;color:var(--m)}
+.prose img{border-radius:var(--r-md)}
+
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}

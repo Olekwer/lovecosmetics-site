@@ -1,0 +1,55 @@
+/* Design tokens — LoveCosmetics «Soft Bento» */
+:root{
+  /* palette */
+  --m:#8A3A44;          /* marsala — primary */
+  --md:#5E2530;         /* marsala dark — text, footer */
+  --ml:#B5707A;         /* marsala light — accents */
+  --rose:#EBCFD0;       /* rose border */
+  --rose-2:#F3D3D4;     /* promo card */
+  --rose-3:#F3C9CC;     /* badges, highlights */
+  --blush:#F7E9E8;      /* product media bg */
+  --blush-2:#F6E4E3;    /* secondary button */
+  --line:#F3E2E1;       /* hairline */
+  --bg:#FBF4F2;         /* page */
+  --ann:#F3DCDA;        /* announcement bar */
+  --white:#fff;
+  --muted:#86686d;
+  --muted-2:#9b7f83;
+  --muted-3:#B79A9E;
+  --faint:#D9B9BB;
+  --ok:#4F7A5A;
+  --err:#B3261E;
+
+  /* type */
+  --f-display:"Unbounded",system-ui,sans-serif;
+  --f-body:"Manrope",system-ui,sans-serif;
+  --fs-h1:clamp(40px,5.2vw,66px);
+  --fs-h2:clamp(28px,3.4vw,44px);
+  --fs-h3:clamp(20px,2vw,24px);
+  --fs-body:15px;
+  --fs-sm:13px;
+  --fs-xs:11px;
+
+  /* space */
+  --gap:14px;
+  --pad:20px;
+  --sec:clamp(56px,8vw,100px);
+  --container:1400px;
+
+  /* radius */
+  --r-xl:40px;
+  --r-lg:28px;
+  --r-md:24px;
+  --r-sm:14px;
+  --r-xs:10px;
+  --r-pill:999px;
+
+  /* shadow */
+  --sh-1:0 4px 14px rgba(94,37,48,.08);
+  --sh-2:0 10px 24px rgba(138,58,68,.25);
+  --sh-3:0 24px 60px rgba(94,37,48,.18);
+
+  /* motion */
+  --ease:cubic-bezier(.2,.7,.2,1);
+  --t:.25s var(--ease);
+}
